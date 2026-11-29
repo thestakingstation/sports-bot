@@ -3214,5 +3214,53 @@
     "total_line": null,
     "edge": 38.20278819387608,
     "status": "pending"
+  },
+  {
+    "id": "73ee030121da",
+    "logged_at": "2026-11-29T14:53:13.744377+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "New England Patriots",
+    "away": "Buffalo Bills",
+    "commence_time": "2026-12-06T21:25:00Z",
+    "market_label": "Spread",
+    "pick_display": "New England Patriots +13.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 13.5,
+    "total_line": null,
+    "edge": 38.20278819387608,
+    "status": "pending"
+  },
+  {
+    "id": "801386094283",
+    "logged_at": "2026-11-29T14:53:13.744377+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "New England Patriots",
+    "away": "Buffalo Bills",
+    "commence_time": "2026-12-06T21:25:00Z",
+    "market_label": "Spread",
+    "pick_display": "New England Patriots +13.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 13.5,
+    "total_line": null,
+    "edge": 38.20278819387608,
+    "status": "pending"
+  },
+  {
+    "id": "033fbd40352b",
+    "logged_at": "2026-11-29T14:53:13.744377+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "New England Patriots",
+    "away": "Buffalo Bills",
+    "commence_time": "2026-12-06T21:25:00Z",
+    "market_label": "Spread",
+    "pick_display": "New England Patriots +13.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 13.5,
+    "total_line": null,
+    "edge": 38.20278819387608,
+    "status": "pending"
   }
 ]
