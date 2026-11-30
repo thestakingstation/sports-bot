@@ -3262,5 +3262,53 @@
     "total_line": null,
     "edge": 38.20278819387608,
     "status": "pending"
+  },
+  {
+    "id": "cbd4ba9a91a4",
+    "logged_at": "2026-11-30T18:01:46.450401+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "New England Patriots",
+    "away": "Buffalo Bills",
+    "commence_time": "2026-12-06T21:25:00Z",
+    "market_label": "Spread",
+    "pick_display": "New England Patriots +9.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 9.5,
+    "total_line": null,
+    "edge": 33.47077316893413,
+    "status": "pending"
+  },
+  {
+    "id": "3f9375123962",
+    "logged_at": "2026-11-30T18:01:46.450401+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Denver Broncos",
+    "away": "Miami Dolphins",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Miami Dolphins +15.5",
+    "grade_type": "spread",
+    "grade_side": "away",
+    "home_line": -15.5,
+    "total_line": null,
+    "edge": 33.22169448845721,
+    "status": "pending"
+  },
+  {
+    "id": "cf15dc742ec1",
+    "logged_at": "2026-11-30T18:01:46.450401+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Denver Broncos",
+    "away": "Miami Dolphins",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Miami Dolphins +15.5",
+    "grade_type": "spread",
+    "grade_side": "away",
+    "home_line": -15.5,
+    "total_line": null,
+    "edge": 33.22169448845721,
+    "status": "pending"
   }
 ]
