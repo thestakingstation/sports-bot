@@ -3790,5 +3790,53 @@
     "total_line": null,
     "edge": 40.878878027413215,
     "status": "pending"
+  },
+  {
+    "id": "19f210fa4262",
+    "logged_at": "2026-12-12T21:25:36.831791+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Miami Dolphins",
+    "away": "Chicago Bears",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Miami Dolphins +16.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 16.5,
+    "total_line": null,
+    "edge": 44.436608382176566,
+    "status": "pending"
+  },
+  {
+    "id": "1a4801b908b3",
+    "logged_at": "2026-12-12T21:25:36.831791+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Miami Dolphins",
+    "away": "Chicago Bears",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Miami Dolphins +16.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 16.5,
+    "total_line": null,
+    "edge": 44.2085822453992,
+    "status": "pending"
+  },
+  {
+    "id": "98488d1f9d1b",
+    "logged_at": "2026-12-12T21:25:36.831791+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Miami Dolphins",
+    "away": "Chicago Bears",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Miami Dolphins +16.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 16.5,
+    "total_line": null,
+    "edge": 44.2085822453992,
+    "status": "pending"
   }
 ]
