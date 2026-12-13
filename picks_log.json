@@ -3838,5 +3838,53 @@
     "total_line": null,
     "edge": 44.2085822453992,
     "status": "pending"
+  },
+  {
+    "id": "72dbca58008c",
+    "logged_at": "2026-12-13T20:44:53.893905+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Philadelphia Eagles",
+    "away": "Indianapolis Colts",
+    "commence_time": "2026-12-13T18:02:40Z",
+    "market_label": "Spread",
+    "pick_display": "Philadelphia Eagles +26.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 26.5,
+    "total_line": null,
+    "edge": 78.0801594604927,
+    "status": "pending"
+  },
+  {
+    "id": "81f5a00d463f",
+    "logged_at": "2026-12-13T20:44:53.893905+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Cleveland Browns",
+    "away": "Atlanta Falcons",
+    "commence_time": "2026-12-13T18:02:29Z",
+    "market_label": "Spread",
+    "pick_display": "Atlanta Falcons +18.5",
+    "grade_type": "spread",
+    "grade_side": "away",
+    "home_line": -18.5,
+    "total_line": null,
+    "edge": 75.71808807147707,
+    "status": "pending"
+  },
+  {
+    "id": "edc8e4c7c303",
+    "logged_at": "2026-12-13T20:44:53.893905+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Philadelphia Eagles",
+    "away": "Indianapolis Colts",
+    "commence_time": "2026-12-13T18:02:40Z",
+    "market_label": "Spread",
+    "pick_display": "Philadelphia Eagles +26.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 26.5,
+    "total_line": null,
+    "edge": 75.58750771215034,
+    "status": "pending"
   }
 ]
