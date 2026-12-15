@@ -3886,5 +3886,53 @@
     "total_line": null,
     "edge": 75.58750771215034,
     "status": "pending"
+  },
+  {
+    "id": "b4dadba6adc8",
+    "logged_at": "2026-12-15T00:09:52.887536+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Philadelphia Eagles",
+    "away": "Seattle Seahawks",
+    "commence_time": "2026-12-19T22:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Philadelphia Eagles +12",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 12.0,
+    "total_line": null,
+    "edge": 35.86052583381289,
+    "status": "pending"
+  },
+  {
+    "id": "1fe6cf3696e3",
+    "logged_at": "2026-12-15T00:09:52.887536+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Los Angeles Chargers",
+    "away": "San Francisco 49ers",
+    "commence_time": "2026-12-18T01:15:00Z",
+    "market_label": "Spread",
+    "pick_display": "Los Angeles Chargers +11",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 11.0,
+    "total_line": null,
+    "edge": 35.21789822548918,
+    "status": "pending"
+  },
+  {
+    "id": "1db550d18247",
+    "logged_at": "2026-12-15T00:09:52.887536+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Los Angeles Chargers",
+    "away": "San Francisco 49ers",
+    "commence_time": "2026-12-18T01:15:00Z",
+    "market_label": "Spread",
+    "pick_display": "Los Angeles Chargers +11.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 11.5,
+    "total_line": null,
+    "edge": 35.01407016943955,
+    "status": "pending"
   }
 ]
