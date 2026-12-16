@@ -3982,5 +3982,53 @@
     "total_line": null,
     "edge": 35.427550426816,
     "status": "pending"
+  },
+  {
+    "id": "1dba2f3a608d",
+    "logged_at": "2026-12-16T16:35:57.955131+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Philadelphia Eagles",
+    "away": "Seattle Seahawks",
+    "commence_time": "2026-12-19T22:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Philadelphia Eagles +12",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 12.0,
+    "total_line": null,
+    "edge": 35.86052583381289,
+    "status": "pending"
+  },
+  {
+    "id": "681b72e18471",
+    "logged_at": "2026-12-16T16:35:57.955131+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Philadelphia Eagles",
+    "away": "Seattle Seahawks",
+    "commence_time": "2026-12-19T22:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Philadelphia Eagles +12",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 12.0,
+    "total_line": null,
+    "edge": 35.86052583381289,
+    "status": "pending"
+  },
+  {
+    "id": "eb1e59133a1b",
+    "logged_at": "2026-12-16T16:35:57.955131+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Philadelphia Eagles",
+    "away": "Seattle Seahawks",
+    "commence_time": "2026-12-19T22:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Philadelphia Eagles +12",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 12.0,
+    "total_line": null,
+    "edge": 35.427550426816,
+    "status": "pending"
   }
 ]
