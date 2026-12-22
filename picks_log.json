@@ -4270,5 +4270,53 @@
     "total_line": 3.0,
     "edge": 26.215151107697242,
     "status": "pending"
+  },
+  {
+    "id": "81541cf8caaf",
+    "logged_at": "2026-12-22T13:19:34.533132+00:00",
+    "sport": "soccer_epl",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "commence_time": "2026-12-27T19:00:00Z",
+    "market_label": "Total Goals",
+    "pick_display": "Under 3.0",
+    "grade_type": "total",
+    "grade_side": "under",
+    "home_line": null,
+    "total_line": 3.0,
+    "edge": 26.533705713656108,
+    "status": "pending"
+  },
+  {
+    "id": "c49a3b305893",
+    "logged_at": "2026-12-22T13:19:34.533132+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Philadelphia Eagles",
+    "away": "Houston Texans",
+    "commence_time": "2026-12-25T01:15:00Z",
+    "market_label": "Spread",
+    "pick_display": "Philadelphia Eagles +7",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 7.0,
+    "total_line": null,
+    "edge": 26.45667626034416,
+    "status": "pending"
+  },
+  {
+    "id": "762649b85ccf",
+    "logged_at": "2026-12-22T13:19:34.533132+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Indianapolis Colts",
+    "away": "Cincinnati Bengals",
+    "commence_time": "2026-12-26T21:30:00Z",
+    "market_label": "Spread",
+    "pick_display": "Indianapolis Colts +7.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 7.5,
+    "total_line": null,
+    "edge": 26.314998162966596,
+    "status": "pending"
   }
 ]
