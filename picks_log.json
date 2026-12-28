@@ -4558,5 +4558,53 @@
     "total_line": null,
     "edge": 40.878878027413215,
     "status": "pending"
+  },
+  {
+    "id": "03d1c0a6a74f",
+    "logged_at": "2026-12-28T15:20:33.682467+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "commence_time": "2027-01-03T18:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Miami Dolphins +14.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 14.5,
+    "total_line": null,
+    "edge": 41.77707786867241,
+    "status": "pending"
+  },
+  {
+    "id": "e0c71c59defa",
+    "logged_at": "2026-12-28T15:20:33.682467+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "commence_time": "2027-01-03T18:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Miami Dolphins +15.5",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 15.5,
+    "total_line": null,
+    "edge": 41.09237076866001,
+    "status": "pending"
+  },
+  {
+    "id": "e2fdb8ead941",
+    "logged_at": "2026-12-28T15:20:33.682467+00:00",
+    "sport": "americanfootball_nfl",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "commence_time": "2027-01-03T18:00:00Z",
+    "market_label": "Spread",
+    "pick_display": "Miami Dolphins +15",
+    "grade_type": "spread",
+    "grade_side": "home",
+    "home_line": 15.0,
+    "total_line": null,
+    "edge": 40.689304201850184,
+    "status": "pending"
   }
 ]
